@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sovely — Support & Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #11100f;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f5f2ec;
+      --muted: #a69f95;
+      --amber: #f0a45d;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px 72px;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .moon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: radial-gradient(circle at 35% 35%, #f6c98e, #d98236);
+      color: #0b0907;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    nav a:hover {
+      border-color: rgba(240, 164, 93, 0.5);
+      color: var(--amber);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+      color: var(--amber);
+    }
+
+    h3 {
+      margin: 22px 0 6px;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #ded8cf;
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+      color: #ded8cf;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--amber);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .contact-box {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 12px;
+      background: rgba(240, 164, 93, 0.08);
+      border: 1px solid rgba(240, 164, 93, 0.28);
+    }
+
+    .contact-box p {
+      margin: 0;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="moon">☾</div>
+        <div>
+          <h1>Sovely</h1>
+          <p>Baby Sleep Tracker · 100% Offline</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <!-- SUPPORT SECTION -->
+    <section id="support">
+      <h2>Support</h2>
+      <p class="meta">Help, troubleshooting, and contact information for Sovely on iPhone and iPad.</p>
+
+      <h3>How does Sovely calculate sleep estimates?</h3>
+      <p>
+        Sovely starts with general age-based sleep and wake-window ranges informed by established consensus guidelines (AASM and WHO), and gradually learns your child's own rhythm as you log naps and night sleep. Days tagged as sick, teething, vaccine, or travel are automatically excluded so rough patches never throw off your rhythm.
+      </p>
+
+      <h3>How do I share logs with a partner or caregiver?</h3>
+      <p>
+        Because Sovely has no cloud accounts or servers, sharing happens directly between devices. Tap the handover icon in the top bar to generate a private QR code or share a backup file via AirDrop or Messages.
+      </p>
+
+      <h3>Widgets or Live Activity not updating?</h3>
+      <p>
+        Make sure Live Activities are enabled for Sovely in <strong>iOS Settings → Apps → Sovely → Live Activities</strong>. Opening Sovely once after an update refreshes all Home Screen and Lock Screen widgets immediately.
+      </p>
+
+      <h3>Backing up or moving to a new device</h3>
+      <p>
+        Go to <strong>Settings → Data &amp; Help</strong> inside Sovely to export a full local backup file or a PDF summary at any time. Your data is also included in your standard encrypted iCloud/Finder device backup if enabled on your iPhone or iPad.
+      </p>
+
+      <div class="contact-box">
+        <p>
+          <strong>Need help or spotted a bug?</strong><br />
+          Email us directly at <a href="mailto:coldcoffeeclub.app@gmail.com">coldcoffeeclub.app@gmail.com</a> and we will get back to you as soon as possible.
+        </p>
+      </div>
+    </section>
+
+    <!-- PRIVACY POLICY SECTION -->
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="meta">Effective date: November 25, 2026</p>
+
+      <p>
+        Sovely is built from the ground up to respect your family's privacy. The app operates <strong>100% offline</strong> with no user accounts, no cloud servers, no advertisements, and no third-party analytics or tracking SDKs.
+      </p>
+
+      <h3>1. Data We Collect</h3>
+      <p>
+        <strong>We do not collect, transmit, store, or sell any personal data.</strong> Everything you enter into Sovely—including your child's name, birth date, optional due date, sleep logs, feeds, diapers, medicine entries, and preferences—is stored exclusively on your device.
+      </p>
+
+      <h3>2. Local Storage &amp; Widgets</h3>
+      <p>
+        Sleep logs and preferences are stored locally in your device's app storage and a private on-device App Group container solely to keep Sovely's Home Screen widgets, Lock Screen widgets, and Dynamic Island Live Activities in sync. This data never leaves your device unless you explicitly export or share it.
+      </p>
+
+      <h3>3. Optional Device Permissions</h3>
+      <ul>
+        <li><strong>Notifications (optional):</strong> Used strictly to schedule local, on-device reminders for upcoming naps or bedtime. No push notification servers are used.</li>
+        <li><strong>Camera (optional):</strong> Used only when you choose to scan a partner's Sovely handover QR code. Camera input is processed locally in real time and is never recorded, stored, or transmitted.</li>
+      </ul>
+
+      <h3>4. User-Initiated Sharing &amp; Exports</h3>
+      <p>
+        If you choose to export a PDF report, create a JSON backup file, or share a shift handover via QR code or AirDrop, that transfer is initiated and controlled entirely by you using your device's built-in sharing tools.
+      </p>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        Because Sovely does not collect or transmit any information off your device, no personal data about you or your child is ever received by the developer or any third party.
+      </p>
+
+      <h3>6. General Guidance Disclaimer</h3>
+      <p>
+        Sovely is an informational parenting tool and does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional if you have questions or concerns about your child's sleep or health.
+      </p>
+
+      <h3>7. Contact</h3>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at
+        <a href="mailto:coldcoffeeclub.app@gmail.com">coldcoffeeclub.app@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Sovely. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
