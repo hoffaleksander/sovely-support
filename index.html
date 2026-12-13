@@ -175,7 +175,7 @@
         <div class="moon">☾</div>
         <div>
           <h1>Sovely</h1>
-          <p>Baby Sleep Tracker · 100% Offline</p>
+          <p>Baby Sleep Tracker · Offline-First &amp; Private</p>
         </div>
       </div>
       <nav>
@@ -189,24 +189,37 @@
       <h2>Support</h2>
       <p class="meta">Help, troubleshooting, and contact information for Sovely on iPhone and iPad.</p>
 
+      <h3>How does Live Partner Sync (iCloud) work?</h3>
+      <p>
+        Go to <strong>Settings → Live Partner Sync</strong> and tap <strong>Share with partner</strong> to send an Apple iCloud share link via Messages or AirDrop. Once your partner accepts, your entire household—including twins, triplets, or siblings—syncs automatically between both devices with no Sovely account required. Your own iPhone and iPad signed into the same Apple Account also stay in sync automatically.
+      </p>
+      <p>
+        Sovely remains offline-first: if either device loses reception, everything saves locally and merges automatically once back online. For babysitters or grandparents who don't need ongoing iCloud access, you can still use one-off <strong>QR code</strong> or <strong>AirDrop</strong> handover at any time.
+      </p>
+
+      <h3>Why doesn't Dynamic Island start automatically on my partner's locked phone?</h3>
+      <p>
+        Because Sovely runs privately through Apple iCloud without external push servers, iOS does not allow starting a brand-new Live Activity or Dynamic Island timer in the background on a locked device. However, Home Screen and Lock Screen widgets refresh automatically in the background—so adding the Sovely Lock Screen widget lets your partner see active naps at a glance without unlocking. Opening Sovely once starts the Live Activity immediately.
+      </p>
+
+      <h3>How do I track twins, triplets, or siblings?</h3>
+      <p>
+        Add additional children in <strong>Settings → Children</strong> (or via the top bar). Each child keeps an independent sleep engine, live timer, signature color, and per-child reminders. Twins and triplets are detected automatically so you can start sleep for all of them in one tap, and the <strong>Patterns → All children</strong> view highlights shared sleep overlap.
+      </p>
+
       <h3>How does Sovely calculate sleep estimates?</h3>
       <p>
-        Sovely starts with general age-based sleep and wake-window ranges informed by established consensus guidelines (AASM and WHO), and gradually learns your child's own rhythm as you log naps and night sleep. Days tagged as sick, teething, vaccine, or travel are automatically excluded so rough patches never throw off your rhythm.
+        Sovely starts with general age-based sleep and wake-window ranges informed by established consensus guidelines (AASM and WHO), and gradually learns each child's own rhythm as you log naps and night sleep. Days tagged as sick, teething, vaccine, or travel are excluded from learning so rough patches never throw off your rhythm.
       </p>
 
-      <h3>How do I share logs with a partner or caregiver?</h3>
+      <h3>Widgets or Live Activities not updating?</h3>
       <p>
-        Because Sovely has no cloud accounts or servers, sharing happens directly between devices. Tap the handover icon in the top bar to generate a private QR code or share a backup file via AirDrop or Messages.
+        Make sure Live Activities are enabled in <strong>iOS Settings → Apps → Sovely → Live Activities</strong>. For multi-child households, long-press any Home Screen widget and tap <strong>Edit Widget</strong> to pin it to a specific child or leave it empty to show all children on the Medium widget. Note that Low Power Mode or force-quitting the app can delay iOS background widget refreshes.
       </p>
 
-      <h3>Widgets or Live Activity not updating?</h3>
+      <h3>Backing up or exporting your data</h3>
       <p>
-        Make sure Live Activities are enabled for Sovely in <strong>iOS Settings → Apps → Sovely → Live Activities</strong>. Opening Sovely once after an update refreshes all Home Screen and Lock Screen widgets immediately.
-      </p>
-
-      <h3>Backing up or moving to a new device</h3>
-      <p>
-        Go to <strong>Settings → Data &amp; Help</strong> inside Sovely to export a full local backup file or a PDF summary at any time. Your data is also included in your standard encrypted iCloud/Finder device backup if enabled on your iPhone or iPad.
+        Go to <strong>Settings → Data &amp; Help</strong> inside Sovely to export a local JSON backup or a PDF sleep report for any selected period. If iCloud is enabled on your device, your household data also stays safely synced in your private Apple iCloud container.
       </p>
 
       <div class="contact-box">
@@ -220,44 +233,49 @@
     <!-- PRIVACY POLICY SECTION -->
     <section id="privacy">
       <h2>Privacy Policy</h2>
-      <p class="meta">Effective date: November 25, 2026</p>
+      <p class="meta">Effective date: December 13, 2026</p>
 
       <p>
-        Sovely is built from the ground up to respect your family's privacy. The app operates <strong>100% offline</strong> with no user accounts, no cloud servers, no advertisements, and no third-party analytics or tracking SDKs.
+        Sovely is built from the ground up to respect your family's privacy. The app requires <strong>no user accounts</strong>, runs <strong>no third-party servers</strong>, displays <strong>no advertisements</strong>, and includes <strong>no third-party analytics or tracking SDKs</strong>.
       </p>
 
       <h3>1. Data We Collect</h3>
       <p>
-        <strong>We do not collect, transmit, store, or sell any personal data.</strong> Everything you enter into Sovely—including your child's name, birth date, optional due date, sleep logs, feeds, diapers, medicine entries, and preferences—is stored exclusively on your device.
+        <strong>We do not collect, access, store, or sell any personal data.</strong> Everything you enter into Sovely—including child names, birth dates, optional due dates, sleep logs, feeds, diapers, medicine entries, and preferences—is stored locally on your device and, if you have iCloud enabled, synced solely within your own private or partner-shared Apple iCloud (CloudKit) database. The developer has no access to your iCloud data.
       </p>
 
-      <h3>2. Local Storage &amp; Widgets</h3>
+      <h3>2. Local Storage, App Groups &amp; Widgets</h3>
       <p>
-        Sleep logs and preferences are stored locally in your device's app storage and a private on-device App Group container solely to keep Sovely's Home Screen widgets, Lock Screen widgets, and Dynamic Island Live Activities in sync. This data never leaves your device unless you explicitly export or share it.
+        Sleep logs and preferences are stored locally in your device's app storage and an on-device App Group container solely to keep Sovely's Home Screen widgets, Lock Screen widgets, and Dynamic Island Live Activities in sync.
       </p>
 
-      <h3>3. Optional Device Permissions</h3>
+      <h3>3. Optional iCloud Sync &amp; Partner Sharing (Apple CloudKit)</h3>
+      <p>
+        Sovely uses Apple's CloudKit framework to optionally sync your household across your own Apple devices and with a partner you explicitly invite via Apple's native iCloud sharing sheet. All synced records remain inside Apple's encrypted private and shared iCloud databases governed by your Apple Account and Apple's privacy policy. You can stop sharing or remove a participant at any time from <strong>Settings → Live Partner Sync</strong>, and the app works completely offline if you are not signed into iCloud.
+      </p>
+
+      <h3>4. Optional Device Permissions &amp; Background Refresh</h3>
       <ul>
-        <li><strong>Notifications (optional):</strong> Used strictly to schedule local, on-device reminders for upcoming naps or bedtime. No push notification servers are used.</li>
-        <li><strong>Camera (optional):</strong> Used only when you choose to scan a partner's Sovely handover QR code. Camera input is processed locally in real time and is never recorded, stored, or transmitted.</li>
+        <li><strong>Notifications (optional):</strong> Used to schedule local, on-device reminders for upcoming naps or bedtime, and to receive silent Apple CloudKit change notifications so partner updates can refresh local logs and widgets in the background. No third-party push servers are used.</li>
+        <li><strong>Camera (optional):</strong> Used only when you choose to scan a local handover QR code. Camera input is processed locally on-device in real time and is never recorded, stored, or transmitted.</li>
       </ul>
 
-      <h3>4. User-Initiated Sharing &amp; Exports</h3>
+      <h3>5. User-Initiated Exports &amp; Handover</h3>
       <p>
-        If you choose to export a PDF report, create a JSON backup file, or share a shift handover via QR code or AirDrop, that transfer is initiated and controlled entirely by you using your device's built-in sharing tools.
+        If you choose to export a PDF report, create a JSON backup file, or share a one-off shift handover via QR code or AirDrop, that transfer is initiated and controlled entirely by you using your device's built-in sharing tools.
       </p>
 
-      <h3>5. Children's Privacy</h3>
+      <h3>6. Children's Privacy</h3>
       <p>
-        Because Sovely does not collect or transmit any information off your device, no personal data about you or your child is ever received by the developer or any third party.
+        Because Sovely does not collect or transmit any personal information to the developer or any third party, no personal data about you or your children is ever received by us.
       </p>
 
-      <h3>6. General Guidance Disclaimer</h3>
+      <h3>7. General Guidance Disclaimer</h3>
       <p>
         Sovely is an informational parenting tool and does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional if you have questions or concerns about your child's sleep or health.
       </p>
 
-      <h3>7. Contact</h3>
+      <h3>8. Contact</h3>
       <p>
         If you have any questions about this Privacy Policy, please contact us at
         <a href="mailto:coldcoffeeclub.app@gmail.com">coldcoffeeclub.app@gmail.com</a>.
